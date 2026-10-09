@@ -1,5 +1,5 @@
-* Global scoreboard
 * Ads
 * Legendary weapons and upgrades
-* New enemy, between sentinal and warden
 * Rework missiles
+* 2 Player mode
+* 1v1 Mode
